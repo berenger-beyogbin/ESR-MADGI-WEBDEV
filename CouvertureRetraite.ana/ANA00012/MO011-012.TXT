@@ -1,0 +1,6 @@
+//MO011-012.TXT ANA00011 TO ANA00012
+Adherent		TAR	574	nouvelle taille enregistrement : 574
+Adherent	DateEffet	RUB+		DateEffet est une nouvelle rubrique
+Adherent	DateRetraite	RUB+		DateRetraite est une nouvelle rubrique
+Adherent	CotisationAnnuelle	RUB+		CotisationAnnuelle est une nouvelle rubrique
+Adherent	DatePrecompte	RUB+		DatePrecompte est une nouvelle rubrique

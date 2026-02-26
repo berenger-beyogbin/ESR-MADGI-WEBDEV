@@ -1,0 +1,4 @@
+//MO024-025.TXT ANA00024 TO ANA00025
+CotisationAdherent		NFI		nouveau fichier
+Cotisation_Entete		FIC-	Cotisation_Entete	Fichier supprimé Cotisation_Entete
+Cotisation_Detail		FIC-	Cotisation_Detail	Fichier supprimé Cotisation_Detail

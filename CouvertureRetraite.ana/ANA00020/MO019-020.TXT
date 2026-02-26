@@ -1,0 +1,6 @@
+//MO019-020.TXT ANA00019 TO ANA00020
+Adherent		TAR	572	nouvelle taille enregistrement : 572
+Adherent	CotisationAnnuelle	CNW	Entier non signé sur 4 octets$Monétaire	la rubrique CotisationAnnuelle a pour nouveau type Entier non signé sur 4 octets
+Adherent	CotisatioES	CNW	Entier non signé sur 4 octets$Monétaire	la rubrique CotisatioES a pour nouveau type Entier non signé sur 4 octets
+Grade		TAR	26	nouvelle taille enregistrement : 26
+Grade	CotisationAnnuelle	CNW	Entier non signé sur 4 octets$Monétaire	la rubrique CotisationAnnuelle a pour nouveau type Entier non signé sur 4 octets

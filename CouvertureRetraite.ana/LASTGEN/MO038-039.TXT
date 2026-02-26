@@ -1,0 +1,4 @@
+//MO038-039.TXT ANA00038 TO ANA00039
+Cotisation_Detail		TAR	114	nouvelle taille enregistrement : 114
+Cotisation_Detail	Trimestre	NNR	TrimestreNumero	ATTENTION : la rubrique TrimestreNumero a pour nouveau nom Trimestre
+Cotisation_Detail	Trimestre	CNW	Chaîne$Entier non signé sur 1 octet	la rubrique Trimestre a pour nouveau type Chaîne

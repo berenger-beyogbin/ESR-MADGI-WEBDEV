@@ -1,0 +1,3 @@
+//MO018-019.TXT ANA00018 TO ANA00019
+Grade		TAR	32	nouvelle taille enregistrement : 32
+Grade	CotisationAnnuelle	RUB+		CotisationAnnuelle est une nouvelle rubrique

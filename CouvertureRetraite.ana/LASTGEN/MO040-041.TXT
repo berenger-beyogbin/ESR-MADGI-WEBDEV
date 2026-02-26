@@ -1,0 +1,2 @@
+//MO040-041.TXT ANA00040 TO ANA00041
+Cotisation_Detail	Trimestre	CLEN*		la rubrique Trimestre est maintenant une clé

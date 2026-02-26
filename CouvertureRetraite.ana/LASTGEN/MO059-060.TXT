@@ -1,0 +1,4 @@
+//MO059-060.TXT ANA00059 TO ANA00060
+Adherent		TAR	548	nouvelle taille enregistrement : 548
+Adherent	Etat	NNR	Retraite	ATTENTION : la rubrique Retraite a pour nouveau nom Etat
+Adherent	Etat	CNW	Chaîne$Booléen	la rubrique Etat a pour nouveau type Chaîne

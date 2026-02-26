@@ -1,0 +1,4 @@
+//MO034-035.TXT ANA00034 TO ANA00035
+Paiement		TAR	186	nouvelle taille enregistrement : 186
+Paiement	OriginePaiement	NNR	ReferencePaiement	ATTENTION : la rubrique ReferencePaiement a pour nouveau nom OriginePaiement
+Paiement	ObservationDGI	RUB+		ObservationDGI est une nouvelle rubrique

@@ -1,0 +1,3 @@
+//MO010-011.TXT ANA00010 TO ANA00011
+Beneficiaire		TAR	243	nouvelle taille enregistrement : 243
+Beneficiaire	DateEnreg	RUB+		DateEnreg est une nouvelle rubrique

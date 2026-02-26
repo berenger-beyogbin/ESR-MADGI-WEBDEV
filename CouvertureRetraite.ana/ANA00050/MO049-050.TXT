@@ -1,0 +1,3 @@
+//MO049-050.TXT ANA00049 TO ANA00050
+HistoriqueActuarielESR		TAR	149	nouvelle taille enregistrement : 149
+HistoriqueActuarielESR	Version_Calc	RUB+		Version_Calc est une nouvelle rubrique

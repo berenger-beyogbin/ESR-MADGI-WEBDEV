@@ -1,0 +1,4 @@
+//MO036-037.TXT ANA00036 TO ANA00037
+Precompte		TAR	44	nouvelle taille enregistrement : 44
+Precompte	MontantRetour	CNW	Entier non signé sur 4 octets$Monétaire	la rubrique MontantRetour a pour nouveau type Entier non signé sur 4 octets
+Precompte	MontantDepart	RUB+		MontantDepart est une nouvelle rubrique

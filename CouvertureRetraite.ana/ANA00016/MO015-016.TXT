@@ -1,0 +1,3 @@
+//MO015-016.TXT ANA00015 TO ANA00016
+Grade		TAR	22	nouvelle taille enregistrement : 22
+Grade	AgeRetraite	RUB+		AgeRetraite est une nouvelle rubrique

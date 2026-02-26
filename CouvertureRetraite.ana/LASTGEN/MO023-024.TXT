@@ -1,0 +1,4 @@
+//MO023-024.TXT ANA00023 TO ANA00024
+InfoCotisation		TAR	77	nouvelle taille enregistrement : 77
+InfoCotisation	InfoActif	RUB+		InfoActif est une nouvelle rubrique
+InfoAdherent		FIC-	InfoAdherent	Fichier supprimé InfoAdherent

@@ -1,0 +1,13 @@
+//MO028-029.TXT ANA00028 TO ANA00029
+Utilisateur		TAR	360	nouvelle taille enregistrement : 360
+Utilisateur	Profil	RUB+		Profil est une nouvelle rubrique
+Utilisateur	IDAdherent	RUB+		IDAdherent est une nouvelle clé
+Utilisateur	NB_Echec_Con	RUB+		NB_Echec_Con est une nouvelle rubrique
+Utilisateur	Date_Blocage	RUB+		Date_Blocage est une nouvelle rubrique
+Utilisateur	ChangarMdP	RUB+		ChangarMdP est une nouvelle rubrique
+Utilisateur	DateDer_Connexion	RUB+		DateDer_Connexion est une nouvelle rubrique
+Utilisateur	Telephone	RUB+		Telephone est une nouvelle rubrique
+Utilisateur	Date_Creation	RUB+		Date_Creation est une nouvelle rubrique
+Utilisateur	CreePar	RUB+		CreePar est une nouvelle rubrique
+Utilisateur	Date_Modif	RUB+		Date_Modif est une nouvelle rubrique
+Utilisateur	ModifPar	RUB+		ModifPar est une nouvelle rubrique

@@ -1,0 +1,4 @@
+//MO025-026.TXT ANA00025 TO ANA00026
+PiecesDeces		NFI		nouveau fichier
+ParametreGeneraux		NFI		nouveau fichier
+FonctionA		NFI		nouveau fichier

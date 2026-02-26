@@ -1,0 +1,7 @@
+//MO033-034.TXT ANA00033 TO ANA00034
+Compte_ERS		TAR	106	nouvelle taille enregistrement : 106
+Compte_ERS	Capital_Acquis	CNW	Entier non signé sur 4 octets$Monétaire	la rubrique Capital_Acquis a pour nouveau type Entier non signé sur 4 octets
+Compte_ERS	PM	CNW	Entier non signé sur 4 octets$Monétaire	la rubrique PM a pour nouveau type Entier non signé sur 4 octets
+Compte_ERS	PP	RUB+		PP est une nouvelle rubrique
+Compte_ERS	PU	RUB+		PU est une nouvelle rubrique
+Compte_ERS	Valeur_Rachat	CNW	Entier non signé sur 4 octets$Monétaire	la rubrique Valeur_Rachat a pour nouveau type Entier non signé sur 4 octets

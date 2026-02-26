@@ -1,0 +1,2 @@
+//MO054-055.TXT ANA00054 TO ANA00055
+Compte_ESR	Version_Calc	NNR	Vaersion_Calc	ATTENTION : la rubrique Vaersion_Calc a pour nouveau nom Version_Calc

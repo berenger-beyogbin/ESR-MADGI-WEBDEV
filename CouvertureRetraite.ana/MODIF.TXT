@@ -1,0 +1,8 @@
+//MO061-062.TXT ANA00061 TO ANA00062
+Adherent		TAR	552	nouvelle taille enregistrement : 552
+Adherent	Decede	RUB+		Decede est une nouvelle rubrique
+Adherent	AdhesionEnLigne	RUB+		AdhesionEnLigne est une nouvelle rubrique
+Adherent	Retraite	RUB+		Retraite est une nouvelle rubrique
+AdherentTmp		NFI		nouveau fichier
+InfoCotisationTmp		NFI		nouveau fichier
+Placement		NFI		nouveau fichier

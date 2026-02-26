@@ -1,0 +1,8 @@
+//MO031-032.TXT ANA00031 TO ANA00032
+Rente		TAR	104	nouvelle taille enregistrement : 104
+Rente	FraisRente	TAI-	2	la rubrique FraisRente a comme nouvelle taille 3 au lieu de 5
+InfoCotisation		TAR	87	nouvelle taille enregistrement : 87
+InfoCotisation	FraisRente	TAI-	1	la rubrique FraisRente a comme nouvelle taille 3 au lieu de 4
+InfoCotisation	TauxRachat	RUB+		TauxRachat est une nouvelle rubrique
+ParametreGeneraux		TAR	141	nouvelle taille enregistrement : 141
+ParametreGeneraux	Valeur	TAI-	2	la rubrique Valeur a comme nouvelle taille 3 au lieu de 5

@@ -1,0 +1,4 @@
+//MO030-031.TXT ANA00030 TO ANA00031
+InfoCotisation		TAR	85	nouvelle taille enregistrement : 85
+InfoCotisation	TauxGar	RUB+		TauxGar est une nouvelle rubrique
+InfoCotisation	FraisRente	RUB+		FraisRente est une nouvelle rubrique

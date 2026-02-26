@@ -1,0 +1,5 @@
+//MO016-017.TXT ANA00016 TO ANA00017
+Mortalite		TAR	17	nouvelle taille enregistrement : 17
+Mortalite	AgeMort	CLEU*		la rubrique AgeMort est maintenant une clé
+Mortalite	AgeMort	CNW	Identifiant automatique (4 octets)$Entier non signé sur 2 octets	la rubrique AgeMort a pour nouveau type Identifiant automatique (4 oct
+Mortalite	IDMortalite	RUB-		la clé IDMortalite est supprimée

@@ -1,0 +1,5 @@
+//MO027-028.TXT ANA00027 TO ANA00028
+Utilisateur		TAR	271	nouvelle taille enregistrement : 271
+Utilisateur	Matricule	NNR	Login	ATTENTION : la clé Login a pour nouveau nom Matricule
+Utilisateur	Matricule	CLEU*		la rubrique Matricule est maintenant une clé
+Utilisateur	Matricule	TAI-	30	la rubrique Matricule a comme nouvelle taille 11 au lieu de 41

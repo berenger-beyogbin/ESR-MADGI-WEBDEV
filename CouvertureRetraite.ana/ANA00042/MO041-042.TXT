@@ -1,0 +1,3 @@
+//MO041-042.TXT ANA00041 TO ANA00042
+Precompte		TAR	90	nouvelle taille enregistrement : 90
+Precompte	StatutPrecompte	TAI+	3	la rubrique StatutPrecompte a comme nouvelle taille 16 au lieu de 13

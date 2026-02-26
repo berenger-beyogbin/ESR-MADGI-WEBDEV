@@ -1,0 +1,18 @@
+//MO001-002.TXT ANA00001 TO ANA00002
+Adherent		TAR	515	nouvelle taille enregistrement : 515
+Adherent	Matricule	RUB+		Matricule est une nouvelle clé
+Adherent	Nom	RUB+		Nom est une nouvelle rubrique
+Adherent	Prenoms	RUB+		Prenoms est une nouvelle rubrique
+Adherent	Sexe	RUB+		Sexe est une nouvelle rubrique
+Adherent	DateNaiss	RUB+		DateNaiss est une nouvelle rubrique
+Adherent	Grade	RUB+		Grade est une nouvelle rubrique
+Adherent	Emploi	RUB+		Emploi est une nouvelle rubrique
+Adherent	SitMat	RUB+		SitMat est une nouvelle rubrique
+Adherent	Email	RUB+		Email est une nouvelle rubrique
+Adherent	Telephone	RUB+		Telephone est une nouvelle rubrique
+Adherent	DateSouscrip	RUB+		DateSouscrip est une nouvelle rubrique
+Adherent	AgeRetraite	RUB+		AgeRetraite est une nouvelle rubrique
+Adherent	Statut	RUB+		Statut est une nouvelle rubrique
+Beneficiaire		NFI		nouveau fichier
+ParametreVersion		NFI		nouveau fichier
+Mortalite		NFI		nouveau fichier

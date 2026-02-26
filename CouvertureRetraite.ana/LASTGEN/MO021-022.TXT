@@ -1,0 +1,12 @@
+//MO021-022.TXT ANA00021 TO ANA00022
+Adherent		TAR	532	nouvelle taille enregistrement : 532
+Adherent	Grade	RUB-		la rubrique Grade est supprimée
+Adherent	AgeRetraite	RUB-		la rubrique AgeRetraite est supprimée
+Adherent	DateEffet	RUB-		la rubrique DateEffet est supprimée
+Adherent	DateRetraite	RUB-		la rubrique DateRetraite est supprimée
+Adherent	CotisationAnnuelle	RUB-		la rubrique CotisationAnnuelle est supprimée
+Adherent	DatePrecompte	RUB-		la rubrique DatePrecompte est supprimée
+Adherent	CotisatioES	RUB-		la rubrique CotisatioES est supprimée
+Adherent	NbTrimestre	RUB-		la rubrique NbTrimestre est supprimée
+InfoAdherent		NFI		nouveau fichier
+InfoCotisation		NFI		nouveau fichier

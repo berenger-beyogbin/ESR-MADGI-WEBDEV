@@ -1,0 +1,8 @@
+//MO039-040.TXT ANA00039 TO ANA00040
+Precompte		TAR	87	nouvelle taille enregistrement : 87
+Precompte	Annee	RUB+		Annee est une nouvelle rubrique
+Precompte	Trimestre	RUB+		Trimestre est une nouvelle rubrique
+Precompte	StatutPrecompte	RUB+		StatutPrecompte est une nouvelle rubrique
+Precompte	DateGeneration	RUB+		DateGeneration est une nouvelle rubrique
+Precompte	DateRetour	RUB+		DateRetour est une nouvelle rubrique
+Precompte	IDCotisation_Detail	RUB+		IDCotisation_Detail est une nouvelle clé

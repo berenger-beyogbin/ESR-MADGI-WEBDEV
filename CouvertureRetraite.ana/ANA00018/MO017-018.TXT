@@ -1,0 +1,3 @@
+//MO017-018.TXT ANA00017 TO ANA00018
+Mortalite		IDE-*		fichier sans identifiant
+Mortalite	AgeMort	CNW	Entier non signé sur 4 octets$Identifiant automatique (4 octets)	la rubrique AgeMort a pour nouveau type Entier non signé sur 4 octets

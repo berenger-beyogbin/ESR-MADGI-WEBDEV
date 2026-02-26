@@ -1,0 +1,15 @@
+//MO002-003.TXT ANA00002 TO ANA00003
+Cotisation_Entete		NFI		nouveau fichier
+Cotisation_Detail		NFI		nouveau fichier
+Paiement		NFI		nouveau fichier
+Compte_ERS		NFI		nouveau fichier
+Provision_Maths		NFI		nouveau fichier
+Prestation		NFI		nouveau fichier
+Rente		NFI		nouveau fichier
+RenteVersement		NFI		nouveau fichier
+PieceJustif		NFI		nouveau fichier
+Utilisateur		NFI		nouveau fichier
+Role		NFI		nouveau fichier
+UserRole		NFI		nouveau fichier
+Audit		NFI		nouveau fichier
+Cotisation_Entete		FRN		

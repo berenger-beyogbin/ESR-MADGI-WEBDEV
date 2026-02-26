@@ -1,0 +1,3 @@
+//MO056-057.TXT ANA00056 TO ANA00057
+HistoriqueCotisation		TAR	175	nouvelle taille enregistrement : 175
+HistoriqueCotisation	DateCreation	CNW	Date (aaaammjj)$Date et Heure (aaaammjjhhmmssccc)	la rubrique DateCreation a pour nouveau type Date (aaaammjj)

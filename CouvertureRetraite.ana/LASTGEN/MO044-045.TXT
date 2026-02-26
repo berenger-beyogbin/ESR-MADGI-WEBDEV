@@ -1,0 +1,9 @@
+//MO044-045.TXT ANA00044 TO ANA00045
+Cotisation_Detail	Periode	NNR	Trimestre	ATTENTION : la clé Trimestre a pour nouveau nom Periode
+HistoriqueCotisation		TAR	174	nouvelle taille enregistrement : 174
+HistoriqueCotisation	Periode	NNR	Trimestre	ATTENTION : la clé Trimestre a pour nouveau nom Periode
+HistoriqueCotisation	Periode	CLEN*		la rubrique Periode est maintenant une clé
+HistoriqueCotisation	Periode	TAI-	43	la rubrique Periode a comme nouvelle taille 8 au lieu de 51
+HistoriqueCotisation	MontantCotise	CNW	Entier sur 4 octets$Chaîne	la rubrique MontantCotise a pour nouveau type Entier sur 4 octets
+HistoriqueCotisation	AnneeCotisation	RUB-		la rubrique AnneeCotisation est supprimée
+HistoriqueCotisation	TrimestreNumero	RUB-		la rubrique TrimestreNumero est supprimée

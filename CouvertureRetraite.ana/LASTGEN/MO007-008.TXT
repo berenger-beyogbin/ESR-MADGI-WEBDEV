@@ -1,0 +1,3 @@
+//MO007-008.TXT ANA00007 TO ANA00008
+Beneficiaire		TAR	233	nouvelle taille enregistrement : 233
+Beneficiaire	BenefActif	RUB-		la rubrique BenefActif est supprimée

@@ -1,0 +1,3 @@
+//MO004-005.TXT ANA00004 TO ANA00005
+Beneficiaire		TAR	235	nouvelle taille enregistrement : 235
+Beneficiaire	Statut	RUB+		Statut est une nouvelle rubrique

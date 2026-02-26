@@ -1,0 +1,5 @@
+//MO057-058.TXT ANA00057 TO ANA00058
+HistoriqueActuarielESR		TAR	131	nouvelle taille enregistrement : 131
+HistoriqueActuarielESR	CapitalAcquis	CNW	Entier non signé sur 4 octets$Monétaire	la rubrique CapitalAcquis a pour nouveau type Entier non signé sur 4 octets
+HistoriqueActuarielESR	ProvisionMathematique	CNW	Entier non signé sur 4 octets$Monétaire	la rubrique ProvisionMathematique a pour nouveau type Entier non signé sur 4 octets
+HistoriqueActuarielESR	CotisationPP	CNW	Entier non signé sur 4 octets$Monétaire	la rubrique CotisationPP a pour nouveau type Entier non signé sur 4 octets

@@ -1,0 +1,3 @@
+//MO053-054.TXT ANA00053 TO ANA00054
+Adherent		TAR	533	nouvelle taille enregistrement : 533
+Adherent	Retraite	RUB+		Retraite est une nouvelle rubrique
